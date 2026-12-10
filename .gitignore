@@ -1,0 +1,13 @@
+# Secrets and local run files
+.env
+.env.*
+input.json
+*.log
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Dependencies
+node_modules/
