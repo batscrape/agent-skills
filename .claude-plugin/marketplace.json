@@ -9,8 +9,8 @@
   "version": "0.1.0",
   "plugins": [
     {
-      "name": "douyin-radar",
-      "source": "./skills/douyin-radar",
+      "name": "douyin-trend-research",
+      "source": "./skills/douyin-trend-research",
       "skills": "./",
       "description": "Search Douyin (抖音), China's version of TikTok, by keyword or hashtag.",
       "author": {
@@ -34,8 +34,8 @@
       "version": "0.1.0"
     },
     {
-      "name": "football-radar",
-      "source": "./skills/football-radar",
+      "name": "football-scores-and-fixtures",
+      "source": "./skills/football-scores-and-fixtures",
       "skills": "./",
       "description": "Get football (soccer) fixtures, live scores, results and team profiles for 11 European competitions and 214 teams, as structured data for JSON or CSV export.",
       "author": {
@@ -58,8 +58,8 @@
       "version": "0.1.0"
     },
     {
-      "name": "real-estate-radar",
-      "source": "./skills/real-estate-radar",
+      "name": "real-estate-market-research",
+      "source": "./skills/real-estate-market-research",
       "skills": "./",
       "description": "Find and analyse US homes for sale, for rent and recently sold on Realtor.com.",
       "author": {
@@ -82,8 +82,8 @@
       "version": "0.1.0"
     },
     {
-      "name": "reddit-radar",
-      "source": "./skills/reddit-radar",
+      "name": "reddit-brand-monitor",
+      "source": "./skills/reddit-brand-monitor",
       "skills": "./",
       "description": "Find, monitor and analyse Reddit posts and comments by keyword.",
       "author": {
@@ -106,8 +106,8 @@
       "version": "0.1.0"
     },
     {
-      "name": "threads-radar",
-      "source": "./skills/threads-radar",
+      "name": "threads-brand-monitor",
+      "source": "./skills/threads-brand-monitor",
       "skills": "./",
       "description": "Find, monitor and analyse public Threads posts.",
       "author": {
@@ -130,8 +130,33 @@
       "version": "0.1.0"
     },
     {
-      "name": "tiktok-radar",
-      "source": "./skills/tiktok-radar",
+      "name": "tiktok-shop-product-research",
+      "source": "./skills/tiktok-shop-product-research",
+      "skills": "./",
+      "description": "Research US TikTok Shop products, stores and buyer reviews.",
+      "author": {
+        "name": "BatScrape"
+      },
+      "license": "Apache-2.0",
+      "keywords": [
+        "tiktok-shop",
+        "tiktok-shop-scraper",
+        "product-research",
+        "dropshipping",
+        "winning-products",
+        "tiktok-affiliate",
+        "price-monitoring",
+        "competitor-tracking",
+        "product-reviews",
+        "ecommerce-data",
+        "apify"
+      ],
+      "category": "data-extraction",
+      "version": "0.1.0"
+    },
+    {
+      "name": "tiktok-trend-research",
+      "source": "./skills/tiktok-trend-research",
       "skills": "./",
       "description": "Search and analyse public TikTok videos by keyword.",
       "author": {
@@ -150,31 +175,6 @@
         "hashtag-monitoring",
         "engagement",
         "social-media-data",
-        "apify"
-      ],
-      "category": "data-extraction",
-      "version": "0.1.0"
-    },
-    {
-      "name": "tiktok-shop-radar",
-      "source": "./skills/tiktok-shop-radar",
-      "skills": "./",
-      "description": "Research US TikTok Shop products, stores and buyer reviews.",
-      "author": {
-        "name": "BatScrape"
-      },
-      "license": "Apache-2.0",
-      "keywords": [
-        "tiktok-shop",
-        "tiktok-shop-scraper",
-        "product-research",
-        "dropshipping",
-        "winning-products",
-        "tiktok-affiliate",
-        "price-monitoring",
-        "competitor-tracking",
-        "product-reviews",
-        "ecommerce-data",
         "apify"
       ],
       "category": "data-extraction",
