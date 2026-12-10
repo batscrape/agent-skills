@@ -1,0 +1,20 @@
+{
+  "name": "batscrape-agent-skills",
+  "version": "0.1.0",
+  "description": "Agent Skills that collect public web data with BatScrape's Apify Actors, with cost estimates and run caps built in",
+  "author": {
+    "name": "BatScrape",
+    "email": "info@batscrape.com",
+    "url": "https://batscrape.com"
+  },
+  "homepage": "https://github.com/batscrape/agent-skills",
+  "repository": "https://github.com/batscrape/agent-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "apify",
+    "scraping",
+    "data-extraction",
+    "social-media",
+    "agent-skills"
+  ]
+}
