@@ -31,7 +31,7 @@
         "apify"
       ],
       "category": "data-extraction",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "name": "football-scores-and-fixtures",
@@ -55,7 +55,7 @@
         "apify"
       ],
       "category": "data-extraction",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "name": "real-estate-market-research",
@@ -79,7 +79,7 @@
         "apify"
       ],
       "category": "data-extraction",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "name": "reddit-brand-monitor",
@@ -103,7 +103,7 @@
         "apify"
       ],
       "category": "data-extraction",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "name": "threads-brand-monitor",
@@ -127,7 +127,7 @@
         "apify"
       ],
       "category": "data-extraction",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "name": "tiktok-shop-product-research",
@@ -152,7 +152,7 @@
         "apify"
       ],
       "category": "data-extraction",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "name": "tiktok-trend-research",
@@ -178,7 +178,7 @@
         "apify"
       ],
       "category": "data-extraction",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ]
 }
