@@ -1,0 +1,5 @@
+{
+  "name": "batscrape-agent-skills",
+  "version": "0.1.1",
+  "description": "Agent Skills that collect public web data with BatScrape's Apify Actors: Threads, TikTok, TikTok Shop, Douyin, Reddit, Realtor.com and football. Each skill estimates and caps the cost before a run."
+}

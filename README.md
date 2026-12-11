@@ -48,6 +48,12 @@ claude plugin marketplace add batscrape/agent-skills
 claude plugin install threads-brand-monitor@batscrape-agent-skills
 ```
 
+In Gemini CLI, the repo is also an extension that bundles all seven skills:
+
+```bash
+gemini extensions install https://github.com/batscrape/agent-skills
+```
+
 You can also copy a folder from `skills/` into the folder where your agent looks for skills. Use the
 project folder to add a skill to one project, or the personal folder to add it to every project:
 
