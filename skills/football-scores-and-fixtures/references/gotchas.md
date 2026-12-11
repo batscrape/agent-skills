@@ -17,7 +17,7 @@ The live price list names the two query events but doesn't say what triggers the
 above comes from the Actor's README in its default build (0.0.26) and from BatScrape's site, which
 agree.
 
-- **Confirm the current prices:** `curl -s https://api.apify.com/v2/actors/batscrape~followscores-scraper`
+- **Confirm the current prices:** `curl -s -A batscrape-skills/football-scores-and-fixtures https://api.apify.com/v2/actors/batscrape~followscores-scraper`
   returns them in the last entry of `data.pricingInfos`. No token is needed. After the first run, compare the cost settled in Console with
   your estimate.
 - **The README's cost examples are out of date.** They use $0.0007 per item, and one line says

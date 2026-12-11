@@ -11,7 +11,7 @@ Cost guardrails, limits and fixes. Read this when estimating a run or when a res
 | Actor start | $0.0005 per run |
 | Post delivered | $0.00149 each ($1.49 per 1,000) |
 
-- **Confirm the current prices:** `curl -s https://api.apify.com/v2/actors/batscrape~threads-scraper`
+- **Confirm the current prices:** `curl -s -A batscrape-skills/threads-brand-monitor https://api.apify.com/v2/actors/batscrape~threads-scraper`
   returns them in the last entry of `data.pricingInfos`. No token is needed. After the first run, compare the cost settled in Console with
   your estimate.
 - **The cost ceiling is `$0.0005 + maxItems × $0.00149`.** A post found twice is charged once.

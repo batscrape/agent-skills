@@ -15,7 +15,7 @@ checked on 2026-12-10:
 | Search result | Scale (SILVER) | $0.00447 each ($4.47 per 1,000) |
 | Search result | Business (GOLD) | $0.00446 each ($4.46 per 1,000) |
 
-- **Confirm the current prices:** `curl -s https://api.apify.com/v2/actors/batscrape~douyin-scraper`
+- **Confirm the current prices:** `curl -s -A batscrape-skills/douyin-trend-research https://api.apify.com/v2/actors/batscrape~douyin-scraper`
   returns them in the last entry of `data.pricingInfos`. The result prices by tier are under
   `pricingPerEvent.actorChargeEvents["dataset-item"].eventTieredPricingUsd`. No token is needed.
   After the first run, compare the cost settled in Console with
@@ -87,4 +87,4 @@ endpoint, or `--timeout SECONDS` in the CLI.
 | HTTP 408 from run-sync | The run took longer than 300 seconds | Run it asynchronously and poll. |
 | Status `TIMED-OUT` | The run passed its timeout, 300 seconds by default | Rerun asynchronously with a longer timeout, or lower the caps. |
 | Run ended at the budget | It reached `maxTotalChargeUsd` | Raise the limit with the user's consent, or narrow the input. |
-| The CLI rejects `--user-agent` | The CLI is older than 1.5.0, which added the flag | Update it with `npm install -g apify-cli@latest`, or drop the flag and rerun the same command. |
+| The CLI rejects `--user-agent` | The CLI is older than 1.5.0, which added the flag | Update the CLI as Troubleshooting in SKILL.md says, or drop the flag and rerun the same command. |
